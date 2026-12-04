@@ -1,1 +1,39 @@
-export function field(name,value,label){const wrap=document.createElement('label');const caption=document.createElement('span');caption.textContent=label;let node;if(Array.isArray(value)||typeof value==='object'){node=document.createElement('textarea');node.value=JSON.stringify(value,null,2);node.rows=Math.min(10,Math.max(3,Array.isArray(value)?value.length+1:5))}else{node=document.createElement('input');node.type=typeof value==='number'?'number':typeof value==='boolean'?'checkbox':'text';if(node.type==='number')node.step='any';if(node.type==='checkbox')node.checked=value;else node.value=value}node.name=name;wrap.append(caption,node);return wrap}export function fieldValue(node,original){if(Array.isArray(original)||typeof original==='object'){try{return JSON.parse(node.value)}catch{throw Error(`${node.previousElementSibling.textContent}：JSON 格式不正确`)}}if(typeof original==='number'){if(!node.value.trim()||!Number.isFinite(node.valueAsNumber))throw Error(`${node.name} 需要数字`);return node.valueAsNumber}if(typeof original==='boolean')return node.checked;return node.value}
+export function field(name, value, label) {
+  const wrapper = document.createElement('label');
+  const caption = document.createElement('span');
+  caption.textContent = label;
+  let input;
+  if (typeof value === 'object') {
+    input = document.createElement('textarea');
+    input.value = JSON.stringify(value, null, 2);
+    input.rows = Array.isArray(value) ? Math.min(10, Math.max(3, value.length + 1)) : 5;
+  } else {
+    input = document.createElement('input');
+    input.type = {number: 'number', boolean: 'checkbox'}[typeof value] ?? 'text';
+    if (input.type === 'number') input.step = 'any';
+    if (input.type === 'checkbox') input.checked = value;
+    else input.value = value;
+  }
+  input.name = name;
+  wrapper.append(caption, input);
+  return wrapper;
+}
+
+export function fieldValue(input, original) {
+  const label = input.previousElementSibling.textContent;
+  switch (typeof original) {
+    case 'object':
+      try {
+        return JSON.parse(input.value);
+      } catch {
+        throw new Error(`${label}：JSON 格式不正确`);
+      }
+    case 'number':
+      if (!Number.isFinite(input.valueAsNumber)) throw new Error(`${label}需要数字`);
+      return input.valueAsNumber;
+    case 'boolean':
+      return input.checked;
+    default:
+      return input.value;
+  }
+}

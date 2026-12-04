@@ -1,1 +1,24 @@
-export function renderArtifacts(root,artifacts){root.replaceChildren();for(const a of artifacts){const b=document.createElement('button');b.type='button';b.textContent='下载 '+a.name;b.onclick=()=>{const raw=Uint8Array.from(atob(a.data),c=>c.charCodeAt(0));const url=URL.createObjectURL(new Blob([raw],{type:a.mime}));const link=document.createElement('a');link.href=url;link.download=a.name;link.click();setTimeout(()=>URL.revokeObjectURL(url),2000)};root.append(b)}}
+function artifactURL(artifact) {
+  const bytes = Uint8Array.from(atob(artifact.data), char => char.charCodeAt(0));
+  return URL.createObjectURL(new Blob([bytes], {type: artifact.mime}));
+}
+
+function download(artifact) {
+  const url = artifactURL(artifact);
+  const link = document.createElement('a');
+  link.href = url;
+  link.download = artifact.name;
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(url), 2000);
+}
+
+export function renderArtifacts(root, artifacts) {
+  root.replaceChildren();
+  for (const artifact of artifacts) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.textContent = `下载 ${artifact.name}`;
+    button.addEventListener('click', () => download(artifact));
+    root.append(button);
+  }
+}

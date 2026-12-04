@@ -1,1 +1,22 @@
-function cell(tag,value){const e=document.createElement(tag);e.textContent=value;return e}export function renderTable(root,columns,rows){const table=document.createElement('table'),head=document.createElement('thead'),line=document.createElement('tr');for(const c of columns)line.append(cell('th',c));head.append(line);const body=document.createElement('tbody');for(const row of rows){const tr=document.createElement('tr');for(const v of row)tr.append(cell('td',v));body.append(tr)}table.append(head,body);root.replaceChildren(table)}
+function cell(tag, value) {
+  const element = document.createElement(tag);
+  element.textContent = value;
+  return element;
+}
+
+export function renderTable(root, columns, rows) {
+  const table = document.createElement('table');
+  const head = table.createTHead();
+  const heading = head.insertRow();
+  for (const column of columns) {
+    const header = cell('th', column);
+    header.scope = 'col';
+    heading.append(header);
+  }
+  const body = table.createTBody();
+  for (const values of rows) {
+    const row = body.insertRow();
+    for (const value of values) row.append(cell('td', value));
+  }
+  root.replaceChildren(table);
+}

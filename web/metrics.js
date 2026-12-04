@@ -1,1 +1,12 @@
-export function renderMetrics(root,list){root.replaceChildren();for(const item of list){const card=document.createElement('article'),label=document.createElement('span'),value=document.createElement('strong');label.textContent=item.label;value.textContent=item.value;card.append(label,value);root.append(card)}}
+export function renderMetrics(root, metrics) {
+  root.replaceChildren();
+  for (const metric of metrics) {
+    const card = document.createElement('article');
+    const label = document.createElement('span');
+    const value = document.createElement('strong');
+    label.textContent = metric.label;
+    value.textContent = metric.value;
+    card.append(label, value);
+    root.append(card);
+  }
+}

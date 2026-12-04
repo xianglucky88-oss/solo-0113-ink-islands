@@ -1,1 +1,11 @@
-let old;export function showPreview(root,svg){const blob=new Blob([svg],{type:'image/svg+xml'});const url=URL.createObjectURL(blob);const image=document.createElement('img');image.alt='领域运算校样';image.src=url;root.replaceChildren(image);if(old)URL.revokeObjectURL(old);old=url}
+let previousURL;
+
+export function showPreview(root, svg) {
+  const url = URL.createObjectURL(new Blob([svg], {type: 'image/svg+xml'}));
+  const image = document.createElement('img');
+  image.alt = '计算结果预览';
+  image.src = url;
+  root.replaceChildren(image);
+  if (previousURL) URL.revokeObjectURL(previousURL);
+  previousURL = url;
+}
