@@ -1,0 +1,1 @@
+export function renderMetrics(root,list){root.replaceChildren();for(const item of list){const card=document.createElement('article'),label=document.createElement('span'),value=document.createElement('strong');label.textContent=item.label;value.textContent=item.value;card.append(label,value);root.append(card)}}

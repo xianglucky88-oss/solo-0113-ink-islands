@@ -1,0 +1,1 @@
+let old;export function showPreview(root,svg){const blob=new Blob([svg],{type:'image/svg+xml'});const url=URL.createObjectURL(blob);const image=document.createElement('img');image.alt='领域运算校样';image.src=url;root.replaceChildren(image);if(old)URL.revokeObjectURL(old);old=url}

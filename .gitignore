@@ -1,0 +1,10 @@
+/build/
+/bin/
+.env
+.env.*
+.envrc
+.direnv/
+!.env.example
+!.env.sample
+!.env.template
+.DS_Store

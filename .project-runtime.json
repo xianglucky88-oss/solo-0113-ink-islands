@@ -1,0 +1,24 @@
+{
+  "project_shape": "fullstack",
+  "language": "Go",
+  "source_extensions": [
+    ".go",
+    ".js"
+  ],
+  "testing": "deferred",
+  "build_command": "mkdir -p build && go build -o build/workbench .",
+  "workflow_checks": [
+    {
+      "workflow_id": "flow-1",
+      "command": "./build/workbench -check"
+    },
+    {
+      "workflow_id": "flow-2",
+      "command": "./build/workbench -check"
+    },
+    {
+      "workflow_id": "flow-3",
+      "command": "./build/workbench -check"
+    }
+  ]
+}

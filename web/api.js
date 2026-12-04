@@ -1,0 +1,1 @@
+async function request(path,options){const res=await fetch(path,options);const data=await res.json();if(!res.ok)throw Error(data.error||res.statusText);return data}export const get=path=>request(path);export const send=(path,data)=>request(path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});

@@ -1,0 +1,113 @@
+{
+  "project_shape": "fullstack",
+  "modules": [
+    {
+      "id": "transport",
+      "name": "HTTP 输入与路由",
+      "paths": [
+        "http_decode.go",
+        "http_run.go",
+        "routes.go"
+      ]
+    },
+    {
+      "id": "presentation",
+      "name": "结果视图与产物",
+      "paths": [
+        "result.go",
+        "artifact.go",
+        "web/app.js"
+      ]
+    },
+    {
+      "id": "domain-1",
+      "name": "线稿分组",
+      "paths": [
+        "binarize.go",
+        "adjacency.go",
+        "components.go"
+      ]
+    },
+    {
+      "id": "domain-2",
+      "name": "拓扑追踪",
+      "paths": [
+        "boundary_edges.go",
+        "edge_turn.go",
+        "loop_trace.go"
+      ]
+    },
+    {
+      "id": "domain-3",
+      "name": "SVG 交付",
+      "paths": [
+        "simplify.go",
+        "area.go",
+        "ink_svg.go"
+      ]
+    }
+  ],
+  "workflows": [
+    {
+      "id": "flow-1",
+      "name": "线稿分组",
+      "entry": "POST /api/run / go executable -check",
+      "steps": [
+        "读取并校验输入",
+        "线稿分组",
+        "生成可观察校样"
+      ],
+      "module_ids": [
+        "transport",
+        "domain-1",
+        "presentation"
+      ],
+      "success": "四邻域分组与过滤计数正确",
+      "failure": "对角像素不应被误连",
+      "verification": "./build/workbench -check"
+    },
+    {
+      "id": "flow-2",
+      "name": "拓扑追踪",
+      "entry": "POST /api/run / go executable -check",
+      "steps": [
+        "读取并校验输入",
+        "拓扑追踪",
+        "生成可观察校样"
+      ],
+      "module_ids": [
+        "transport",
+        "domain-2",
+        "presentation"
+      ],
+      "success": "完整闭环并识别样例内孔",
+      "failure": "漏边会改变组件孔洞及面积",
+      "verification": "./build/workbench -check"
+    },
+    {
+      "id": "flow-3",
+      "name": "SVG 交付",
+      "entry": "POST /api/run / go executable -check",
+      "steps": [
+        "读取并校验输入",
+        "SVG 交付",
+        "生成可观察校样"
+      ],
+      "module_ids": [
+        "transport",
+        "domain-3",
+        "presentation"
+      ],
+      "success": "面积守恒且成为可编辑轮廓",
+      "failure": "简化改变原始像素面积",
+      "verification": "./build/workbench -check"
+    }
+  ],
+  "complexity": {
+    "mechanisms": [
+      "线稿分组",
+      "拓扑追踪",
+      "SVG 交付"
+    ]
+  }
+}
