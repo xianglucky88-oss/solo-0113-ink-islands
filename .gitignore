@@ -1,5 +1,24 @@
+# Build directories and Go executables
 /build/
 /bin/
+/dist/
+/workbench
+/ink-islands
+*.exe
+*.test
+*.o
+*.a
+*.so
+*.so.*
+*.dylib
+*.dll
+
+# Test coverage and profiles
+/coverage.out
+*.prof
+*.pprof
+
+# Local environment and direnv state
 .env
 .env.*
 .envrc
@@ -7,4 +26,11 @@
 !.env.example
 !.env.sample
 !.env.template
+!.env.*.example
+!.env.*.sample
+!.env.*.template
+
+# Local OS files and private task material
 .DS_Store
+Thumbs.db
+*-task-private/
