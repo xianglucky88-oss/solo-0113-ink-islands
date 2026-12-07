@@ -1,0 +1,192 @@
+{
+  "svg": "downloaded/ink-islands-plan.svg",
+  "request": "plan-request.json",
+  "w": 26,
+  "h": 16,
+  "pathCount": 2,
+  "paths": [
+    {
+      "id": 1,
+      "rule": "nonzero",
+      "loopVertexCounts": [
+        24,
+        6
+      ],
+      "flips": 2,
+      "blackLost": 0,
+      "whiteGained": 2,
+      "blackLostPixels": [],
+      "whiteGainPixels": [
+        [
+          9,
+          2
+        ],
+        [
+          10,
+          3
+        ]
+      ],
+      "originalLoopCounts": [
+        26,
+        10
+      ],
+      "svgLoopCounts": [
+        24,
+        6
+      ]
+    },
+    {
+      "id": 2,
+      "rule": "nonzero",
+      "loopVertexCounts": [
+        20,
+        6
+      ],
+      "flips": 0,
+      "blackLost": 0,
+      "whiteGained": 0,
+      "blackLostPixels": [],
+      "whiteGainPixels": [],
+      "originalLoopCounts": [
+        20,
+        10
+      ],
+      "svgLoopCounts": [
+        20,
+        6
+      ]
+    }
+  ],
+  "global": {
+    "originalInkPixels": 139,
+    "renderedInkPixels": 141,
+    "missingInk": [],
+    "overflow": [
+      [
+        9,
+        2
+      ],
+      [
+        10,
+        3
+      ]
+    ],
+    "missingCount": 0,
+    "overflowCount": 2,
+    "sameColorCells": 414,
+    "totalCells": 416
+  },
+  "checks": [
+    {
+      "check": "global: no missing ink (漏墨=0)",
+      "pass": true,
+      "detail": "missing=[]"
+    },
+    {
+      "check": "global: overflow exactly the two stair-notch pixels",
+      "pass": true,
+      "detail": "overflow=[[9, 2], [10, 3]]"
+    },
+    {
+      "check": "island 1: SVG flips match planner claim",
+      "pass": true,
+      "detail": "flips=2 lost=[] gain=[[9, 2], [10, 3]]"
+    },
+    {
+      "check": "island 1: every parsed ring simple (no self intersect/touch)",
+      "pass": true,
+      "detail": "badLoops=[]"
+    },
+    {
+      "check": "island 1: same-island rings disjoint (no new contact)",
+      "pass": true,
+      "detail": "contacts=[]"
+    },
+    {
+      "check": "island 1: every hole ring stays inside the ORIGINAL outer ring",
+      "pass": true,
+      "detail": "escapedHoles=[]"
+    },
+    {
+      "check": "island 1: all 22 circled outer corners retained",
+      "pass": true,
+      "detail": "missing=[]"
+    },
+    {
+      "check": "island 1: finished vertices 30 <= cap 30",
+      "pass": true,
+      "detail": "total=30"
+    },
+    {
+      "check": "island 1 circled white pixel (6,9) stays in hole 1",
+      "pass": true,
+      "detail": "ringRelation=1(1=inside,2=boundary,0=outside) pathInk=False"
+    },
+    {
+      "check": "island 1 circled white pixel (7,9) stays in hole 1",
+      "pass": true,
+      "detail": "ringRelation=1(1=inside,2=boundary,0=outside) pathInk=False"
+    },
+    {
+      "check": "island 1 does not cover island 2 black cells",
+      "pass": true,
+      "detail": "covered=[]"
+    },
+    {
+      "check": "island 2: SVG flips match planner claim",
+      "pass": true,
+      "detail": "flips=0 lost=[] gain=[]"
+    },
+    {
+      "check": "island 2: every parsed ring simple (no self intersect/touch)",
+      "pass": true,
+      "detail": "badLoops=[]"
+    },
+    {
+      "check": "island 2: same-island rings disjoint (no new contact)",
+      "pass": true,
+      "detail": "contacts=[]"
+    },
+    {
+      "check": "island 2: every hole ring stays inside the ORIGINAL outer ring",
+      "pass": true,
+      "detail": "escapedHoles=[]"
+    },
+    {
+      "check": "island 2: all 17 circled outer corners retained",
+      "pass": true,
+      "detail": "missing=[]"
+    },
+    {
+      "check": "island 2: finished vertices 26 <= cap 26",
+      "pass": true,
+      "detail": "total=26"
+    },
+    {
+      "check": "island 2 circled white pixel (18,9) stays in hole 1",
+      "pass": true,
+      "detail": "ringRelation=1(1=inside,2=boundary,0=outside) pathInk=False"
+    },
+    {
+      "check": "island 2 circled white pixel (19,9) stays in hole 1",
+      "pass": true,
+      "detail": "ringRelation=1(1=inside,2=boundary,0=outside) pathInk=False"
+    },
+    {
+      "check": "island 2 does not cover island 1 black cells",
+      "pass": true,
+      "detail": "covered=[]"
+    },
+    {
+      "check": "cross-island rings 1<->2 no new contact",
+      "pass": true,
+      "detail": ""
+    }
+  ],
+  "ok": true,
+  "planResponse": {
+    "totalFlips": 2,
+    "totalPoints": 56,
+    "ok": true
+  }
+}

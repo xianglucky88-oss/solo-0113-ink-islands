@@ -1,0 +1,51 @@
+[S1 totalFlips] got=2 want=2 -> PASS
+[S1 totalPoints] got=56 want=56 -> PASS
+[S1 sameColor] got=414 want=414 -> PASS
+[S1-A id] got=1 want=1 -> PASS
+[S1-A points] got=30 want=30 -> PASS
+[S1-A flips] got=2 want=2 -> PASS
+[S1-A blackLost] got=0 want=0 -> PASS
+[S1-A whiteGained] got=2 want=2 -> PASS
+[S1-A deletions] got=[(9,3) (10,4) (6,10) (8,10) (9,10) (8,9)] want=[(9,3) (10,4) (6,10) (8,10) (9,10) (8,9)] -> PASS
+[S1-B points] got=26 want=26 -> PASS
+[S1-B flips] got=0 want=0 -> PASS
+[S1-B deletions] got=[(18,9) (17,9) (18,10) (20,10)] want=[(18,9) (17,9) (18,10) (20,10)] -> PASS
+[G2 group feasible (optimum avoids trap combo)] got=true want=true -> PASS
+[G2 totalFlips] got=0 want=0 -> PASS
+[G2 totalPoints] got=58 want=58 -> PASS
+[G4 group feasible (optimum avoids closure combo)] got=true want=true -> PASS
+[G4 totalFlips] got=0 want=0 -> PASS
+[G4 totalPoints] got=58 want=58 -> PASS
+[G3 full group infeasible] got=false want=false -> PASS
+[G3 relax-vertex feasible] got=true want=true -> PASS
+[G3 relax-vertex flips] got=0 want=0 -> PASS
+[G3 relax-vertex points] got=58 want=58 -> PASS
+[G3 relax-flips feasible] got=true want=true -> PASS
+[G3 relax-flips flips] got=3 want=3 -> PASS
+[G3 relax-flips points] got=55 want=55 -> PASS
+[G3 relax-flips A deletions] got=[(9,3) (10,4) (11,5) (6,10) (8,10) (9,10) (8,9)] want=[(9,3) (10,4) (11,5) (6,10) (8,10) (9,10) (8,9)] -> PASS
+[G3b full infeasible] got=false want=false -> PASS
+[G3b relax-vertex feasible] got=true want=true -> PASS
+[G3b relax-flips still infeasible] got=false want=false -> PASS
+[budget trap: 3 singles all qualified] got=true want=true -> PASS
+[budget trap: single flips] got=[1 1 1] want=[1 1 1] -> PASS
+[budget trap: combo flips] got=3 want=3 -> PASS
+[budget trap: combo rejected by pixel cap] got=false want=false -> PASS
+[hole trap: 3 singles all qualified] got=true want=true -> PASS
+[hole trap: single flips] got=[3 1 0] want=[3 1 0] -> PASS
+[hole trap: combo hard-rejected (hole closed)] got=false want=false -> PASS
+[hole trap: reason names circled (6,9)] got=true want=true -> PASS
+
+===== 验收套件结论 =====
+场景 G2-阶梯误差预算陷阱组(V_A=35,F_A=1)   feasible=true  flips=0  points=58  
+场景 G4-小孔关闭陷阱组(V_A=35,F_A=5)     feasible=true  flips=0  points=58  
+场景 G3-无法交稿组(V_A=29,F_A=1)       feasible=false flips=0  points=0   island 1 has no candidate satisfying its caps and hard constraints
+场景 G3-只去顶点上限                    feasible=true  flips=0  points=58  
+场景 G3-只去像素误差上限                  feasible=true  flips=3  points=55  
+场景 G3b-顶点上限低于拓扑下限(V_A=24,F_A=2) feasible=false flips=0  points=0   island 1 has no candidate satisfying its caps and hard constraints
+场景 G3b-只去顶点上限                   feasible=true  flips=0  points=58  
+场景 G3b-只去像素误差上限                 feasible=false flips=0  points=0   island 1 has no candidate satisfying its caps and hard constraints
+陷阱 陷阱一：斜阶梯三个局部误差最小删点（V=35,F=1）: 单点合格=true 组合合格=false (combo flips=3 reasons=[])
+陷阱 陷阱二：小孔三个低误差删点组合关闭同一白孔（V=35,F=5）: 单点合格=true 组合合格=false (combo flips=5 reasons=[circled pixel (6,9) leaves hole 1 circled pixel (6,9) becomes ink])
+全部确定性验收断言通过。
+workflow checks passed

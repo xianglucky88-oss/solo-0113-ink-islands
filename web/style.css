@@ -190,3 +190,128 @@ th {
     grid-template-columns: 1fr;
   }
 }
+
+/* ---- 约束短路径方案面板 ---- */
+.plan-panel {
+  margin-top: 34px;
+  padding-top: 22px;
+  border-top: 2px solid #b3aaa0;
+}
+.plan-panel h3 {
+  margin: 22px 0 10px;
+  font-size: 17px;
+}
+.plan-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.plan-head h3 {
+  margin: 0;
+}
+.plan-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #fff;
+}
+.plan-badge.ok { background: #2f6b4f; }
+.plan-badge.bad { background: #9a3b2f; }
+.plan-metrics {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin: 14px 0;
+}
+.plan-metric {
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 10px 16px;
+  min-width: 132px;
+  display: flex;
+  flex-direction: column;
+}
+.plan-metric strong {
+  font-size: 22px;
+}
+.plan-metric span {
+  font-size: 12px;
+  color: #6b6258;
+}
+.plan-table {
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  margin-bottom: 14px;
+  font-size: 13px;
+}
+.plan-dels, .plan-diagnostic {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 12px;
+  max-width: 420px;
+  word-break: break-word;
+}
+.plan-svg-wrap {
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  padding: 10px;
+  overflow: auto;
+  margin-bottom: 12px;
+}
+.plan-svg-wrap svg {
+  width: 100%;
+  height: auto;
+  max-width: 760px;
+  display: block;
+}
+.plan-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+.plan-btn {
+  border: 0;
+  border-radius: 6px;
+  background: #39755a;
+  color: #fff;
+  padding: 9px 16px;
+  font-size: 14px;
+  cursor: pointer;
+}
+.plan-btn:hover { background: #2f6b4f; }
+.plan-trap {
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 10px 14px;
+  margin: 10px 0;
+}
+.plan-trap summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.plan-combo {
+  font-size: 13px;
+  color: #7a4a22;
+  font-family: ui-monospace, monospace;
+}
+.plan-assertions pre {
+  background: #26241f;
+  color: #d8e6d2;
+  padding: 14px;
+  border-radius: 6px;
+  overflow: auto;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.plan-loading, .plan-error {
+  padding: 12px;
+  color: #6b6258;
+}
+.plan-error { color: #9a3b2f; }

@@ -1,0 +1,78 @@
+PASS  S1 feasible: go=True py=True
+PASS  S1 totalFlips: go=2 py=2
+PASS  S1 totalPoints: go=56 py=56
+PASS  S1 island 1 flips: go=2 py=2
+PASS  S1 island 1 points: go=30 py=30
+PASS  S1 island 1 deletions: go=[(9, 3), (10, 4), (6, 10), (8, 10), (9, 10), (8, 9)] py=[(9, 3), (10, 4), (6, 10), (8, 10), (9, 10), (8, 9)]
+PASS  S1 island 2 flips: go=0 py=0
+PASS  S1 island 2 points: go=26 py=26
+PASS  S1 island 2 deletions: go=[(18, 9), (17, 9), (18, 10), (20, 10)] py=[(18, 9), (17, 9), (18, 10), (20, 10)]
+PASS  G2-trap-request feasible: go=True py=True
+PASS  G2-trap-request flips: go=0 py=0
+PASS  G2-trap-request points: go=58 py=58
+PASS  G2-trap-request island 1 flips: go=0 py=0
+PASS  G2-trap-request island 1 points: go=32 py=32
+PASS  G2-trap-request island 1 deletions: go=[(6, 10), (8, 10), (9, 10), (8, 9)] py=[(6, 10), (8, 10), (9, 10), (8, 9)]
+PASS  G2-trap-request island 2 flips: go=0 py=0
+PASS  G2-trap-request island 2 points: go=26 py=26
+PASS  G2-trap-request island 2 deletions: go=[(18, 9), (17, 9), (18, 10), (20, 10)] py=[(18, 9), (17, 9), (18, 10), (20, 10)]
+PASS  G4-hole-trap-request feasible: go=True py=True
+PASS  G4-hole-trap-request flips: go=0 py=0
+PASS  G4-hole-trap-request points: go=58 py=58
+PASS  G4-hole-trap-request island 1 flips: go=0 py=0
+PASS  G4-hole-trap-request island 1 points: go=32 py=32
+PASS  G4-hole-trap-request island 1 deletions: go=[(6, 10), (8, 10), (9, 10), (8, 9)] py=[(6, 10), (8, 10), (9, 10), (8, 9)]
+PASS  G4-hole-trap-request island 2 flips: go=0 py=0
+PASS  G4-hole-trap-request island 2 points: go=26 py=26
+PASS  G4-hole-trap-request island 2 deletions: go=[(18, 9), (17, 9), (18, 10), (20, 10)] py=[(18, 9), (17, 9), (18, 10), (20, 10)]
+PASS  G3-infeasible feasible: go=False py=False
+PASS  G3-infeasible island 1 infeasible: go=False py=False
+PASS  G3-infeasible island 2 flips: go=0 py=0
+PASS  G3-infeasible island 2 points: go=26 py=26
+PASS  G3-infeasible island 2 deletions: go=[(18, 9), (17, 9), (18, 10), (20, 10)] py=[(18, 9), (17, 9), (18, 10), (20, 10)]
+PASS  G3-relaxVertex feasible: go=True py=True
+PASS  G3-relaxVertex flips: go=0 py=0
+PASS  G3-relaxVertex points: go=58 py=58
+PASS  G3-relaxVertex island 1 flips: go=0 py=0
+PASS  G3-relaxVertex island 1 points: go=32 py=32
+PASS  G3-relaxVertex island 1 deletions: go=[(6, 10), (8, 10), (9, 10), (8, 9)] py=[(6, 10), (8, 10), (9, 10), (8, 9)]
+PASS  G3-relaxVertex island 2 flips: go=0 py=0
+PASS  G3-relaxVertex island 2 points: go=26 py=26
+PASS  G3-relaxVertex island 2 deletions: go=[(18, 9), (17, 9), (18, 10), (20, 10)] py=[(18, 9), (17, 9), (18, 10), (20, 10)]
+PASS  G3-relaxFlips feasible: go=True py=True
+PASS  G3-relaxFlips flips: go=3 py=3
+PASS  G3-relaxFlips points: go=55 py=55
+PASS  G3-relaxFlips island 1 flips: go=3 py=3
+PASS  G3-relaxFlips island 1 points: go=29 py=29
+PASS  G3-relaxFlips island 1 deletions: go=[(9, 3), (10, 4), (11, 5), (6, 10), (8, 10), (9, 10), (8, 9)] py=[(9, 3), (10, 4), (11, 5), (6, 10), (8, 10), (9, 10), (8, 9)]
+PASS  G3-relaxFlips island 2 flips: go=0 py=0
+PASS  G3-relaxFlips island 2 points: go=26 py=26
+PASS  G3-relaxFlips island 2 deletions: go=[(18, 9), (17, 9), (18, 10), (20, 10)] py=[(18, 9), (17, 9), (18, 10), (20, 10)]
+PASS  G3b-infeasible feasible: go=False py=False
+PASS  G3b-infeasible island 1 infeasible: go=False py=False
+PASS  G3b-infeasible island 2 flips: go=0 py=0
+PASS  G3b-infeasible island 2 points: go=26 py=26
+PASS  G3b-infeasible island 2 deletions: go=[(18, 9), (17, 9), (18, 10), (20, 10)] py=[(18, 9), (17, 9), (18, 10), (20, 10)]
+PASS  G3b-relaxVertex feasible: go=True py=True
+PASS  G3b-relaxVertex flips: go=0 py=0
+PASS  G3b-relaxVertex points: go=58 py=58
+PASS  G3b-relaxVertex island 1 flips: go=0 py=0
+PASS  G3b-relaxVertex island 1 points: go=32 py=32
+PASS  G3b-relaxVertex island 1 deletions: go=[(6, 10), (8, 10), (9, 10), (8, 9)] py=[(6, 10), (8, 10), (9, 10), (8, 9)]
+PASS  G3b-relaxVertex island 2 flips: go=0 py=0
+PASS  G3b-relaxVertex island 2 points: go=26 py=26
+PASS  G3b-relaxVertex island 2 deletions: go=[(18, 9), (17, 9), (18, 10), (20, 10)] py=[(18, 9), (17, 9), (18, 10), (20, 10)]
+PASS  G3b-relaxFlips feasible: go=False py=False
+PASS  G3b-relaxFlips island 1 infeasible: go=False py=False
+PASS  G3b-relaxFlips island 2 flips: go=0 py=0
+PASS  G3b-relaxFlips island 2 points: go=26 py=26
+PASS  G3b-relaxFlips island 2 deletions: go=[(18, 9), (17, 9), (18, 10), (20, 10)] py=[(18, 9), (17, 9), (18, 10), (20, 10)]
+PASS  budget trap solo flips: go=[1, 1, 1] py=[1, 1, 1]
+PASS  budget trap combo flips: go=3 py=3
+PASS  budget trap combo rejected: go=False py=False
+PASS  hole trap solo flips: go=[3, 1, 0] py=[3, 1, 0]
+PASS  hole trap combo flips: go=5 py=5
+PASS  hole trap combo rejected: go=False py=False
+PASS  hole trap closure reason: go=True py=True
+
+0 cross-check failures

@@ -12,6 +12,12 @@ func verify() error {
 	if err := domainChecks(); err != nil {
 		return err
 	}
+	if err := planGeometryChecks(); err != nil {
+		return err
+	}
+	if err := acceptanceChecks(); err != nil {
+		return err
+	}
 	r := routes()
 	for _, path := range []string{"/", "/app.js", "/api/demo", "/api/info"} {
 		w := httptest.NewRecorder()

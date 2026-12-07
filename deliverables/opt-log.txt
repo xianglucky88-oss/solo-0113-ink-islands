@@ -1,0 +1,88 @@
+island 1: 16384 subsets, 8048 hard-valid, enum 11.5s, orig points 36
+island 2: 8192 subsets, 4024 hard-valid, enum 5.1s, orig points 30
+
+Island A hard-valid (points -> min flips):
+  points=25 minFlips=8
+  points=26 minFlips=6
+  points=27 minFlips=5
+  points=28 minFlips=4
+  points=29 minFlips=3
+  points=30 minFlips=2
+  points=31 minFlips=1
+  points=32 minFlips=0
+  points=33 minFlips=0
+  points=34 minFlips=0
+  points=35 minFlips=0
+  points=36 minFlips=0
+  min hard points A: 25
+  min hard points B: 20
+
+=== S1-accept: feasible=True crossClean=True totFlips=2 totPoints=56
+  island 1: flips=2 (lost 0/gain 2) pts=30 del=[[9, 3], [10, 4], [6, 10], [8, 10], [9, 10], [8, 9]]
+  island 2: flips=0 (lost 0/gain 0) pts=26 del=[[18, 9], [17, 9], [18, 10], [20, 10]]
+
+=== TRAP G2 stair budget ===
+  solo {'slot': 0, 'point': [9, 3], 'flips': 1, 'points': 35, 'soloHardValid': True, 'soloOkUnderV35F1': True, 'reasons': []}
+  solo {'slot': 1, 'point': [10, 4], 'flips': 1, 'points': 35, 'soloHardValid': True, 'soloOkUnderV35F1': True, 'reasons': []}
+  solo {'slot': 2, 'point': [11, 5], 'flips': 1, 'points': 35, 'soloHardValid': True, 'soloOkUnderV35F1': True, 'reasons': []}
+  combo {'slots': [0, 1, 2], 'del': [[9, 3], [10, 4], [11, 5]], 'flips': 3, 'points': 33, 'hardValid': True, 'reasons': [], 'okUnderV35F1': False}
+
+=== G2-stair-trap-request: feasible=True crossClean=True totFlips=0 totPoints=58
+  island 1: flips=0 (lost 0/gain 0) pts=32 del=[[6, 10], [8, 10], [9, 10], [8, 9]]
+  island 2: flips=0 (lost 0/gain 0) pts=26 del=[[18, 9], [17, 9], [18, 10], [20, 10]]
+
+=== TRAP G4 hole close ===
+  solo {'slot': 4, 'point': [5, 8], 'flips': 3, 'points': 35, 'soloHardValid': True, 'soloOkUnderV35F5': True, 'reasons': []}
+  solo {'slot': 5, 'point': [5, 10], 'flips': 1, 'points': 35, 'soloHardValid': True, 'soloOkUnderV35F5': True, 'reasons': []}
+  solo {'slot': 6, 'point': [6, 10], 'flips': 0, 'points': 35, 'soloHardValid': True, 'soloOkUnderV35F5': True, 'reasons': []}
+  combo {'slots': [4, 5, 6], 'del': [[5, 8], [5, 10], [6, 10]], 'flips': 5, 'points': 33, 'hardValid': False, 'reasons': ['mark 6,9 leaves hole1', 'mark 6,9 becomes ink'], 'okUnderV35F5': False}
+
+=== G4-hole-trap-request: feasible=True crossClean=True totFlips=0 totPoints=58
+  island 1: flips=0 (lost 0/gain 0) pts=32 del=[[6, 10], [8, 10], [9, 10], [8, 9]]
+  island 2: flips=0 (lost 0/gain 0) pts=26 del=[[18, 9], [17, 9], [18, 10], [20, 10]]
+
+=== G3probe V=29 F=1: feasible=False crossClean=True totFlips=None totPoints=None
+  island 1: NO eligible candidate
+  island 2: flips=0 (lost 0/gain 0) pts=26 del=[[18, 9], [17, 9], [18, 10], [20, 10]]
+
+=== G3probe V=28 F=1: feasible=False crossClean=True totFlips=None totPoints=None
+  island 1: NO eligible candidate
+  island 2: flips=0 (lost 0/gain 0) pts=26 del=[[18, 9], [17, 9], [18, 10], [20, 10]]
+
+=== G3probe V=27 F=1: feasible=False crossClean=True totFlips=None totPoints=None
+  island 1: NO eligible candidate
+  island 2: flips=0 (lost 0/gain 0) pts=26 del=[[18, 9], [17, 9], [18, 10], [20, 10]]
+
+=== G3probe V=29 F=0: feasible=False crossClean=True totFlips=None totPoints=None
+  island 1: NO eligible candidate
+  island 2: flips=0 (lost 0/gain 0) pts=26 del=[[18, 9], [17, 9], [18, 10], [20, 10]]
+
+=== G3probe V=26 F=2: feasible=False crossClean=True totFlips=None totPoints=None
+  island 1: NO eligible candidate
+  island 2: flips=0 (lost 0/gain 0) pts=26 del=[[18, 9], [17, 9], [18, 10], [20, 10]]
+
+=== G3-infeasible: feasible=False crossClean=True totFlips=None totPoints=None
+  island 1: NO eligible candidate
+  island 2: flips=0 (lost 0/gain 0) pts=26 del=[[18, 9], [17, 9], [18, 10], [20, 10]]
+
+=== G3-relax-vertex-only: feasible=True crossClean=True totFlips=0 totPoints=58
+  island 1: flips=0 (lost 0/gain 0) pts=32 del=[[6, 10], [8, 10], [9, 10], [8, 9]]
+  island 2: flips=0 (lost 0/gain 0) pts=26 del=[[18, 9], [17, 9], [18, 10], [20, 10]]
+
+=== G3-relax-flips-only: feasible=True crossClean=True totFlips=3 totPoints=55
+  island 1: flips=3 (lost 0/gain 3) pts=29 del=[[9, 3], [10, 4], [11, 5], [6, 10], [8, 10], [9, 10], [8, 9]]
+  island 2: flips=0 (lost 0/gain 0) pts=26 del=[[18, 9], [17, 9], [18, 10], [20, 10]]
+
+=== G3b-infeasible V=24 F=2: feasible=False crossClean=True totFlips=None totPoints=None
+  island 1: NO eligible candidate
+  island 2: flips=0 (lost 0/gain 0) pts=26 del=[[18, 9], [17, 9], [18, 10], [20, 10]]
+
+=== G3b-relax-vertex-only: feasible=True crossClean=True totFlips=0 totPoints=58
+  island 1: flips=0 (lost 0/gain 0) pts=32 del=[[6, 10], [8, 10], [9, 10], [8, 9]]
+  island 2: flips=0 (lost 0/gain 0) pts=26 del=[[18, 9], [17, 9], [18, 10], [20, 10]]
+
+=== G3b-relax-flips-only: feasible=False crossClean=True totFlips=None totPoints=None
+  island 1: NO eligible candidate
+  island 2: flips=0 (lost 0/gain 0) pts=26 del=[[18, 9], [17, 9], [18, 10], [20, 10]]
+
+wrote deliverables/python-reference.json in 16.6s
